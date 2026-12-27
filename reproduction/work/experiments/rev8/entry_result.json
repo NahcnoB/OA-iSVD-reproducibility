@@ -1,0 +1,22 @@
+{
+  "switch_after": 176,
+  "append": 177,
+  "q": 6,
+  "probed": 90,
+  "steps": 288,
+  "kappa": 77.6609059699316,
+  "dyadic_exponent": 110,
+  "dV": 6.532060029796978e-14,
+  "dSin": 2.1171402938359495e-13,
+  "dW_hypothetical": 2.1184056625565906e-13,
+  "pi": 2.1092225564208764e-13,
+  "jZ": 1.4094734288481224e-14,
+  "abs_diff": 7.917737415073065e-16,
+  "radius": 2.8189468576994366e-14,
+  "radius_div_dSin": 0.13314879821175743,
+  "pi_error_percent": 0.37398265188780533,
+  "no_weights_percent": 22.193162301312796,
+  "no_alignment_percent": 7.2639363389813365,
+  "weight_term_alone_percent": 12.546834408151565,
+  "cosine": 0.24560076191800162
+}

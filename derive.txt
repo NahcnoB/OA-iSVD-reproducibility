@@ -1,0 +1,12 @@
+publicplots/data/six_modes.npz
+work/experiments/diagnostics/plate_data/piv.npz
+work/experiments/rev4/plots/piv.npz
+work/experiments/diagnostics/phase.csv
+work/experiments/diagnostics/plate_data/wake.npz
+work/experiments/rev4/plots/wake.npz
+work/experiments/rev4/plots/terms.npz
+work/reference/sigma.csv
+work/experiments/diagnostics/cfd/per_mode.csv
+work/experiments/rev6/precision/base_trace.csv
+work/experiments/rev6/precision/carry_trace.csv
+work/experiments/rev6/precision/round_trace.csv

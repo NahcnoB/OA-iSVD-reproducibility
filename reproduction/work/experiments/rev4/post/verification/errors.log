@@ -1,0 +1,27 @@
+PV H 96 1.527e-14 2.998e-13 2.965e-13 6.328e-15 1.879e-13
+PV R 96 2.949e-14 2.998e-13 6.998e-13 6.328e-15 1.879e-13
+PV N 96 1.162e-14 2.456e-13 4.202e-13 4.885e-15 2.194e-13
+PV O 96 4.938e-14 2.998e-13 1.624e-14 6.328e-15 1.879e-13
+PV ON median x,v 2.721 0.04716 lower counts 0 0 96 20 10
+PV OR median x,v 1.15 0.02394 lower counts 48 0 96 0 0
+PV OH median x,v 2.093 0.0618 lower counts 42 0 96 0 0
+PV NH median x,v 0.8084 1.319 lower counts 94 96 0 62 86
+PV NR median x,v 0.4847 0.511 lower counts 96 96 96 62 86
+P H 48 1.527e-14 2.998e-13 2.965e-13 6.328e-15 1.699e-13
+P R 48 2.949e-14 2.998e-13 6.998e-13 6.328e-15 1.699e-13
+P N 48 1.152e-14 2.456e-13 4.202e-13 4.885e-15 8.629e-14
+P O 48 4.938e-14 2.998e-13 1.624e-14 6.328e-15 1.699e-13
+P ON median x,v 5.386 0.04389 lower counts 0 0 48 0 6
+P OR median x,v 2.099 0.02113 lower counts 0 0 48 0 0
+P OH median x,v 3.54 0.05826 lower counts 0 0 48 0 0
+P NH median x,v 0.6251 1.32 lower counts 46 48 0 48 42
+P NR median x,v 0.3965 0.48 lower counts 48 48 48 48 42
+V H 48 1.296e-14 2.517e-13 2.492e-13 3.553e-15 1.879e-13
+V R 48 1.777e-14 2.517e-13 5.432e-13 3.553e-15 1.879e-13
+V N 48 1.162e-14 2.062e-13 3.748e-13 3.553e-15 2.194e-13
+V O 48 1.201e-14 2.517e-13 1.619e-14 3.553e-15 1.879e-13
+V ON median x,v 1.107 0.05018 lower counts 0 0 48 20 4
+V OR median x,v 0.6179 0.0279 lower counts 48 0 48 0 0
+V OH median x,v 0.9486 0.0666 lower counts 42 0 48 0 0
+V NH median x,v 0.8565 1.317 lower counts 48 48 0 14 44
+V NR median x,v 0.558 0.5487 lower counts 48 48 48 14 44

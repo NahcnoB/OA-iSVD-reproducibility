@@ -1,0 +1,8 @@
+reproduction/** -text
+inputs/** binary
+*.bin binary
+*.gz binary
+*.npz binary
+*.npy binary
+*.pdf binary
+*.png binary

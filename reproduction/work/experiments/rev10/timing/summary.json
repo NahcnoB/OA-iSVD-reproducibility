@@ -1,0 +1,289 @@
+{
+  "continuous": {
+    "I": {
+      "methods": {
+        "OA": {
+          "rejected": 13,
+          "attempts": 133,
+          "accepted": 120
+        },
+        "H": {
+          "rejected": 22,
+          "attempts": 142,
+          "accepted": 120
+        },
+        "R": {
+          "rejected": 22,
+          "attempts": 142,
+          "accepted": 120
+        },
+        "D": {
+          "rejected": 35,
+          "attempts": 155,
+          "accepted": 120
+        }
+      },
+      "reference": {
+        "PA": "R",
+        "PB": "R",
+        "TA": "R",
+        "TB": "R",
+        "VA": "R",
+        "VB": "R"
+      },
+      "accepted": {
+        "pairs": 120,
+        "by_case": {
+          "PA": 20,
+          "PB": 20,
+          "TA": 20,
+          "TB": 20,
+          "VA": 20,
+          "VB": 20
+        },
+        "oa_s": 12.2144249542,
+        "reference_s": 13.5844584916,
+        "saving_pct": 10.08530107
+      },
+      "first_pass_pairs": {
+        "pairs": 93,
+        "by_case": {
+          "PA": 15,
+          "PB": 15,
+          "TA": 18,
+          "TB": 15,
+          "VA": 14,
+          "VB": 16
+        },
+        "oa_s": 12.2345208692,
+        "reference_s": 13.5962762066,
+        "saving_pct": 10.01564926
+      }
+    },
+    "II": {
+      "methods": {
+        "OA": {
+          "rejected": 67,
+          "attempts": 227,
+          "accepted": 160
+        },
+        "H": {
+          "rejected": 62,
+          "attempts": 222,
+          "accepted": 160
+        },
+        "R": {
+          "rejected": 52,
+          "attempts": 212,
+          "accepted": 160
+        },
+        "D": {
+          "rejected": 144,
+          "attempts": 304,
+          "accepted": 160
+        }
+      },
+      "reference": {
+        "P1": "R",
+        "P2": "R",
+        "P3": "R",
+        "P4": "R",
+        "V1": "R",
+        "V2": "H",
+        "V3": "R",
+        "V4": "R"
+      },
+      "accepted": {
+        "pairs": 160,
+        "by_case": {
+          "P1": 20,
+          "P2": 20,
+          "P3": 20,
+          "P4": 20,
+          "V1": 20,
+          "V2": 20,
+          "V3": 20,
+          "V4": 20
+        },
+        "oa_s": 24.1501500274,
+        "reference_s": 25.3482852646,
+        "saving_pct": 4.72669147
+      },
+      "first_pass_pairs": {
+        "pairs": 102,
+        "by_case": {
+          "P1": 12,
+          "P2": 12,
+          "P3": 11,
+          "P4": 13,
+          "V1": 15,
+          "V2": 12,
+          "V3": 8,
+          "V4": 19
+        },
+        "oa_s": 23.9615002838,
+        "reference_s": 25.1909023644,
+        "saving_pct": 4.88034157
+      }
+    }
+  },
+  "channel": {
+    "A": {
+      "methods": {
+        "OA": {
+          "rejected": 0,
+          "attempts": 20,
+          "accepted": 20
+        },
+        "H": {
+          "rejected": 43,
+          "attempts": 63,
+          "accepted": 20
+        },
+        "R": {
+          "rejected": 0,
+          "attempts": 20,
+          "accepted": 20
+        },
+        "T": {
+          "rejected": 30,
+          "attempts": 50,
+          "accepted": 20
+        },
+        "N": {
+          "rejected": 0,
+          "attempts": 20,
+          "accepted": 20
+        }
+      },
+      "reference": {
+        "A": "R"
+      },
+      "accepted": {
+        "pairs": 20,
+        "by_case": {
+          "A": 20
+        },
+        "oa_s": 0.4808618522,
+        "reference_s": 0.511765198,
+        "saving_pct": 6.038579
+      },
+      "first_pass_pairs": {
+        "pairs": 20,
+        "by_case": {
+          "A": 20
+        },
+        "oa_s": 0.4808618522,
+        "reference_s": 0.511765198,
+        "saving_pct": 6.038579
+      },
+      "first_attempts": {
+        "pairs": 20,
+        "by_case": {
+          "A": 20
+        },
+        "oa_s": 0.4808618522,
+        "reference_s": 0.511765198,
+        "saving_pct": 6.038579
+      },
+      "first_pass_groups": {
+        "pairs": 17,
+        "by_case": {
+          "A": 17
+        },
+        "oa_s": 0.4868242746,
+        "reference_s": 0.5131478187,
+        "saving_pct": 5.129817
+      }
+    },
+    "B": {
+      "methods": {
+        "OA": {
+          "rejected": 45,
+          "attempts": 65,
+          "accepted": 20
+        },
+        "H": {
+          "rejected": 0,
+          "attempts": 20,
+          "accepted": 20
+        },
+        "R": {
+          "rejected": 0,
+          "attempts": 20,
+          "accepted": 20
+        },
+        "T": {
+          "rejected": 17,
+          "attempts": 37,
+          "accepted": 20
+        },
+        "N": {
+          "rejected": 5,
+          "attempts": 25,
+          "accepted": 20
+        }
+      },
+      "reference": {
+        "B": "R"
+      },
+      "accepted": {
+        "pairs": 20,
+        "by_case": {
+          "B": 20
+        },
+        "oa_s": 0.3981145166,
+        "reference_s": 0.378543077,
+        "saving_pct": -5.17020144
+      },
+      "first_pass_pairs": {
+        "pairs": 19,
+        "by_case": {
+          "B": 19
+        },
+        "oa_s": 0.3980782609,
+        "reference_s": 0.37744891,
+        "saving_pct": -5.4654684
+      },
+      "first_attempts": {
+        "pairs": 20,
+        "by_case": {
+          "B": 20
+        },
+        "oa_s": 0.4023126458,
+        "reference_s": 0.378543077,
+        "saving_pct": -6.27922427
+      },
+      "first_pass_groups": {
+        "pairs": 17,
+        "by_case": {
+          "B": 17
+        },
+        "oa_s": 0.3980973357,
+        "reference_s": 0.3769952058,
+        "saving_pct": -5.59745313
+      }
+    }
+  },
+  "rank_deficit_B": {
+    "all": {
+      "nonrequests": 195,
+      "underestimates": 125,
+      "histogram": {
+        "0": 70,
+        "1": 90,
+        "2": 30,
+        "3": 5
+      }
+    },
+    "q6": {
+      "nonrequests": 60,
+      "underestimates": 43,
+      "histogram": {
+        "0": 17,
+        "1": 31,
+        "2": 12
+      }
+    }
+  }
+}

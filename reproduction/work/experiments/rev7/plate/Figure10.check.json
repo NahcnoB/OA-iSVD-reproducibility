@@ -1,0 +1,219 @@
+{
+  "format": 1,
+  "backend": "matplotlib",
+  "name": "Figure10",
+  "target_width_mm": 166,
+  "pdf": {
+    "width_mm": 166.0056,
+    "height_mm": 57.3885,
+    "embedded_fonts": [
+      "EQEBYP+TeXGyreTermesX-Regular",
+      "VAWCTP+txsys",
+      "EQEBYP+TeXGyreTermesX-Regular",
+      "VCEQOZ+NewTXMI"
+    ],
+    "font_pt_estimates": [
+      6.0,
+      8.33,
+      8.67,
+      9.33
+    ]
+  },
+  "panels": [
+    {
+      "name": "Figure10_field",
+      "kind": "line",
+      "rows": 404,
+      "bounds": [
+        0.0,
+        210.0,
+        5.011872336272715e-16,
+        3.9810717055349722
+      ],
+      "scale": null,
+      "colors": null,
+      "overlays": 0,
+      "dat": {
+        "zones_ij": [
+          [
+            200,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            200,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "min": [
+          1.0,
+          5.498390044961395e-15
+        ],
+        "max": [
+          200.0,
+          0.9999870408536392
+        ],
+        "first_middle_last": [
+          [
+            1.0,
+            0.9999870408536392
+          ],
+          [
+            2.0,
+            0.7429427333636597
+          ],
+          [
+            200.0,
+            1.7253163529766073e-10
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Figure10_forced",
+      "kind": "line",
+      "rows": 406,
+      "bounds": [
+        0.0,
+        210.0,
+        3.1622776601683793e-16,
+        3.9810717055349695e-05
+      ],
+      "scale": null,
+      "colors": null,
+      "overlays": 0,
+      "dat": {
+        "zones_ij": [
+          [
+            200,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            200,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "min": [
+          1.0,
+          3.872131979995504e-15
+        ],
+        "max": [
+          200.0,
+          9.429022575682884e-06
+        ],
+        "first_middle_last": [
+          [
+            1.0,
+            9.370194898311128e-13
+          ],
+          [
+            1.0,
+            8.989325593535943e-13
+          ],
+          [
+            200.0,
+            1.1729335085450066e-09
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Figure10_normal",
+      "kind": "line",
+      "rows": 405,
+      "bounds": [
+        0.0,
+        210.0,
+        3.1622776601683793e-16,
+        3.9810717055349695e-05
+      ],
+      "scale": null,
+      "colors": null,
+      "overlays": 0,
+      "dat": {
+        "zones_ij": [
+          [
+            200,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            200,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "min": [
+          1.0,
+          1.1699380065562632e-15
+        ],
+        "max": [
+          200.0,
+          1.1381740732459921e-08
+        ],
+        "first_middle_last": [
+          [
+            1.0,
+            9.946298808260391e-13
+          ],
+          [
+            128.0,
+            1.1381740732459921e-08
+          ],
+          [
+            128.0,
+            1.7634011565672945e-10
+          ]
+        ]
+      }
+    }
+  ],
+  "sha256": {
+    "Figure10.pdf": "b146abccf31a1bed77e5eaf2ed89f6b6bfac9e18e9f558f2049b727136fce697",
+    "Figure10.png": "f8503e327d64fdc6e5ac1e8df88d1e11d353238e86cd7878ffcc909e79d2ec96",
+    "Figure10_gray.png": "b5adc0d18caf83c148681217767cbe5af167866d4141abdfe977493d50826449",
+    "Figure10.tex": "f037d2e8a9f3fe38dc108b59e2a844622409aae7f056df75ad6c09b44f6d9eef",
+    "layers/Figure10_field.dat": "e964d2489b43e5891cc59d4af44403e83c209fcad4ed155c299590d016a5945b",
+    "layers/Figure10_field.pdf": "c76a488938f8ccc038d0e997b52e96232ee9be840d88daa27f376a7fd85fc37a",
+    "layers/Figure10_forced.dat": "f8d9f1d5fa8e6c7516250e455e907c874c05c9df14ed0f5fd4019a26d6b56968",
+    "layers/Figure10_forced.pdf": "b929f82b859ec98ae53235f6046c58d21528cda697cc7749fd66662f1fb4c6b2",
+    "layers/Figure10_normal.dat": "3f907eca7e8cbb5d6c93bbd70a02bfc4fd3546a98e681a492f953f7a7cbb93b9",
+    "layers/Figure10_normal.pdf": "54087f1461e8cf4f205655484ca8d62962e6b4ab9437f554cda8e2f8241349a0"
+  },
+  "legends": [
+    {
+      "position": "bottom",
+      "panel": null,
+      "rows": 1,
+      "items": 4,
+      "rect_bp": [
+        74.849,
+        12.0,
+        349.853,
+        5.762
+      ]
+    }
+  ],
+  "snapshot_sha256": "d40a033f6341e627e2836691c3b811f8937aa6e351783a37296fdc55dfd78fb7"
+}

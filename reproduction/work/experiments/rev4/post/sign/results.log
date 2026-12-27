@@ -1,0 +1,39 @@
+All 192 output fingerprints and R3-style reconstruction errors reproduced
+P cos -0.321263 -0.235324 -0.192224
+P threshold -1.30808 -1.04944 -0.820478
+P ratio_ideal 1.62431 2.10036 2.61506
+P ratio_measured 1.62338 2.10043 2.61437
+P relative_remainder 0.00708855 0.00996439 0.0160122
+P sign_margin 0.624309 1.10036 1.61506
+P shift 4.70504e-14 4.75459e-14 4.93169e-14
+P gram 5.92321e-13 6.34908e-13 6.99764e-13
+P sign_margin_minus_remainder 0.61693 1.09019 1.60292
+P delta 1.63838 3.41152 5.83854
+P cos_minus_threshold 0.499215 0.813549 1.11586
+P ratio_R3 1.62301 2.09893 2.61137
+P relative_change_in_R_from_split -0.00131 -0.000890811 -0.000352208
+P relative_change_in_O_from_split -0.000237819 -0.00018757 -0.000129041
+P squared_norm_identity_residual 0 4.13003e-14 1.54543e-13
+P agrees_R3 48
+P agrees_split 48
+P positive_margin 48
+P improves 0
+V cos -0.827484 -0.788359 -0.738425
+V threshold -0.377963 -0.374762 -0.373392
+V ratio_ideal 0.566597 0.616529 0.674563
+V ratio_measured 0.566894 0.616707 0.674776
+V relative_remainder 0.0131992 0.0146569 0.0161366
+V sign_margin 0.325437 0.383471 0.433403
+V shift 1.27097e-14 1.2804e-14 1.34131e-14
+V gram 4.24444e-13 4.72594e-13 5.43072e-13
+V sign_margin_minus_remainder 0.309674 0.368494 0.419842
+V delta -0.678968 -0.61989 -0.544965
+V cos_minus_threshold -0.451694 -0.414304 -0.360462
+V ratio_R3 0.567938 0.617929 0.676008
+V relative_change_in_R_from_split -0.00141075 -0.00118481 -0.000885671
+V relative_change_in_O_from_split -0.0032628 -0.00307761 -0.00272695
+V squared_norm_identity_residual 1.11022e-16 1.72085e-14 5.01821e-14
+V agrees_R3 48
+V agrees_split 48
+V positive_margin 48
+V improves 48
