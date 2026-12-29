@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the archived version of this software and its numerical records."
+type: software
+title: "OA-iSVD: Reproducibility package for orthogonality loss and pressure response errors in incremental singular value decomposition of flow snapshots"
+authors:
+  - family-names: Koo
+    given-names: Bonchan
+  - family-names: Kang
+    given-names: Hanbi
+  - family-names: Nam
+    given-names: Hyeonsu
+  - family-names: Ko
+    given-names: Hyeokjun
+version: 1.1.0
+doi: 10.5281/zenodo.25754552
+repository-code: "https://github.com/NahcnoB/OA-iSVD-reproducibility"
+url: "https://doi.org/10.5281/zenodo.25754552"

@@ -1,0 +1,7 @@
+seed 20261236 D sha256 205dc3d03da645d93abd3948de0e80060179b9c7eeb6ca99373dc75f54692882
+Gram of exact dyadic perturbed input complete
+direct eigensolve complete
+mode 128 relative eigenpair residual 3.7937664e-48
+left_deg 1.10981156644757e-07 relative discrepancy 3.12417e-13
+right_deg 1.10942872363715e-07 relative discrepancy 6.66134e-16
+map_rel 6.08306469179752e-10 relative discrepancy 8.19345e-14

@@ -1,0 +1,62 @@
+[
+  {
+    "case": "PA",
+    "path": "DRHDRR",
+    "appends": 480,
+    "requests": 235,
+    "sample_pairs": 30,
+    "max_sample": 1.4097389744071066e-14,
+    "original_eligible": 235,
+    "trace_sha256": "c835664c4e799e3dc3421876a395ae59a3094d09428f64b96030357cf3e809c1"
+  },
+  {
+    "case": "PB",
+    "path": "DHRDRR",
+    "appends": 480,
+    "requests": 235,
+    "sample_pairs": 30,
+    "max_sample": 1.6529995168013698e-14,
+    "original_eligible": 235,
+    "trace_sha256": "a459f2e3a1c6d8e38546eb926af0e7a7a1e16d119ea09dd6f62282420a8e1ef1"
+  },
+  {
+    "case": "TA",
+    "path": "DRHDRR",
+    "appends": 480,
+    "requests": 235,
+    "sample_pairs": 30,
+    "max_sample": 1.3096198582242956e-14,
+    "original_eligible": 235,
+    "trace_sha256": "cd6aa878ed3043d60d76bed01af44e869c3884dcf32a7e0a2366002fcc3800ed"
+  },
+  {
+    "case": "TB",
+    "path": "DHRDRR",
+    "appends": 480,
+    "requests": 235,
+    "sample_pairs": 30,
+    "max_sample": 1.6203359538430982e-14,
+    "original_eligible": 235,
+    "trace_sha256": "1ef897a2e0c3c2b6612c9cc05ba289ca229c56bdc216d894e9628944433f6c8d"
+  },
+  {
+    "case": "VA",
+    "path": "DRHDRR",
+    "appends": 480,
+    "requests": 235,
+    "sample_pairs": 30,
+    "max_sample": 1.2906765347800906e-14,
+    "original_eligible": 235,
+    "trace_sha256": "06af4fad28ae16746e2c7729490661af418ede73c3552097d71be2f4e65005b3"
+  },
+  {
+    "case": "VB",
+    "path": "DHRDRR",
+    "appends": 480,
+    "requests": 235,
+    "sample_pairs": 30,
+    "max_sample": 1.4280333470699907e-14,
+    "original_eligible": 235,
+    "trace_sha256": "814584fe5afe1f094c7b3e50aa3b456f954f83a995d3b596d9b68cd70ea83ded"
+  }
+]

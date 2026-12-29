@@ -1,0 +1,40 @@
+{
+  "shape": [
+    4096,
+    200
+  ],
+  "seed": 1226,
+  "n0": 32,
+  "velocity_sha256": "f209fd14f8f39e2e07038be30d522038fa345adc399733b4ef4782785e226c5f",
+  "factor_sha256": {
+    "batch": "0efe9ca5f2ec5e29f42ef6c097230b2b2dcaa3c277943a5fff76ec6fefb094db",
+    "oa": "c67249a3e9c8bc0e594a90db5f98d3d71c2d231d52a37eb505e562c9fab30e5b",
+    "explicit": "d73d93461a68162a135a54ae586b73eba294d88d6827b0af3e25b6a714071a78",
+    "cgs": "49ae901536a0a844d893590502645901337afce2bf73d869301b9f3d0a2ca7e2"
+  },
+  "paths": {
+    "oa": {
+      "routes": {
+        "D": 36,
+        "H": 132
+      },
+      "requests": 83,
+      "changes": [
+        69
+      ],
+      "repairs": [],
+      "root_retry": [],
+      "dense_core": []
+    },
+    "explicit": {
+      "routes": {
+        "H": 168
+      },
+      "requests": 83,
+      "changes": [],
+      "repairs": [],
+      "root_retry": [],
+      "dense_core": []
+    }
+  }
+}

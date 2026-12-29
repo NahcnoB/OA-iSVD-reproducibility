@@ -1,0 +1,84 @@
+{
+  "X_sha256": "f209fd14f8f39e2e07038be30d522038fa345adc399733b4ef4782785e226c5f",
+  "spectra_sha256": "f8abc2004df3035300230de0579c82b1f0f932e7adb34087519e21ddf92ec3c5",
+  "requests": 83,
+  "values": 7930,
+  "forward_reverse_max_rel": 0.0,
+  "threshold": 1e-10,
+  "precision_bits": [
+    192,
+    256
+  ],
+  "eigenvalue_interval_relative_width": "2^-104",
+  "high_final_max_rel": 3.89099956738074e-32,
+  "high_final_float_mismatches": 0,
+  "cgs_sha256": "49ae901536a0a844d893590502645901337afce2bf73d869301b9f3d0a2ca7e2",
+  "oa": {
+    "tested": 83,
+    "passed": 0,
+    "min": 1.2086822878237656e-09,
+    "max": 1.5862253572768332e-08,
+    "max_scaled_abs": 1.1125453789733488e-15,
+    "worst_n": 191,
+    "final": {
+      "n": 200,
+      "method": "oa",
+      "kappa": 6613590130.270526,
+      "e_sigma": 9.202615106669044e-09,
+      "mode": 200,
+      "passes": 0,
+      "scaled_max_abs": 5.05676729853444e-16
+    }
+  },
+  "explicit": {
+    "tested": 83,
+    "passed": 0,
+    "min": 4.467161507834047e-10,
+    "max": 1.2495682013823144e-08,
+    "max_scaled_abs": 7.03054937161399e-16,
+    "worst_n": 182,
+    "final": {
+      "n": 200,
+      "method": "explicit",
+      "kappa": 6613590130.270526,
+      "e_sigma": 9.82060260070737e-09,
+      "mode": 194,
+      "passes": 0,
+      "scaled_max_abs": 1.5970568616646705e-16
+    }
+  },
+  "batch": {
+    "tested": 83,
+    "passed": 0,
+    "min": 5.034879488169039e-10,
+    "max": 2.428042255716236e-07,
+    "max_scaled_abs": 8.556291362876898e-16,
+    "worst_n": 161,
+    "final": {
+      "n": 200,
+      "method": "batch",
+      "kappa": 6613590130.270526,
+      "e_sigma": 9.459163612779867e-08,
+      "mode": 154,
+      "passes": 0,
+      "scaled_max_abs": 4.438200493747472e-17
+    }
+  },
+  "cgs": {
+    "tested": 1,
+    "passed": 0,
+    "min": 1.540762685734127e-08,
+    "max": 1.540762685734127e-08,
+    "max_scaled_abs": 3.9035304862445167e-16,
+    "worst_n": 200,
+    "final": {
+      "n": 200,
+      "method": "cgs",
+      "kappa": 6613590130.270526,
+      "e_sigma": 1.540762685734127e-08,
+      "mode": 178,
+      "passes": 0,
+      "scaled_max_abs": 3.9035304862445167e-16
+    }
+  }
+}

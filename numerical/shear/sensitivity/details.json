@@ -1,0 +1,673 @@
+{
+  "input_sha256": {
+    "X.bin": "f209fd14f8f39e2e07038be30d522038fa345adc399733b4ef4782785e226c5f",
+    "P.bin": "177c96a15d55bb7281215135d6d3bf67412d8fce7b11159ba98b3af7c8e247d2",
+    "high.npz": "16b21da51ffb1b2893420cb51e6bfe7d030df8fcee8602bbb0a24cdb3224b939",
+    "coefficients.txt": "e9a0bbdb677e462e9cc5f904d73faa603426b0477ed9a348683df35a8335c3ab"
+  },
+  "shape_X": [
+    4096,
+    200
+  ],
+  "shape_P": [
+    2048,
+    200
+  ],
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "factor_seed": 1226,
+  "control": "original",
+  "n0": 32,
+  "permutations": "numpy.default_rng(seed).permutation(4096)",
+  "min_gap_rank": 139,
+  "min_gap": 0.0003334791242914914,
+  "code_sha256": {
+    "factors/run.py": "864a809db587b40869d9570012edf453f0f9776ea284d9373444001c2a1e5db9",
+    "factors/driver.inc": "5cc301afb2775e56602ad98ef5a378ccdb8846fb3711232c370b8cd876b7caae",
+    "factors/headers.json": "88a933bbb6d1a5383f049dea9265511a0d53ba947f3d8ba30ad84b1f21d4c3bf",
+    "response.py": "f0dfac536604db50a4cbca7b1bd2b434b5d7da09d1724ae37c6f8b21b5347459",
+    "integer_products.py": "8ce5282c3cacc36dd7687c99356de9dba6ded901573770d303291b1821257de9"
+  },
+  "runs": {
+    "original": {
+      "paths": {
+        "oa": {
+          "routes": {
+            "D": 36,
+            "H": 132
+          },
+          "requests": 83,
+          "changes": [
+            69
+          ],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        },
+        "explicit": {
+          "routes": {
+            "H": 168
+          },
+          "requests": 83,
+          "changes": [],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        }
+      },
+      "route_matches_original": true,
+      "trace_sha256": "ed63578d288c5a5e61605c0e46f8d3b42133f9651691efc72fa5720efca3d8fe",
+      "rows_sha256": "b83e23eb1db808bf694ae4894d62b50c9840bcd869ba7ac2456f40ddf0530bf3",
+      "X_sha256": "f209fd14f8f39e2e07038be30d522038fa345adc399733b4ef4782785e226c5f",
+      "methods": {
+        "oa": {
+          "factor_sha256": "c67249a3e9c8bc0e594a90db5f98d3d71c2d231d52a37eb505e562c9fab30e5b",
+          "reverse_relative_difference": {
+            "139": 3.3306690738754696e-16,
+            "140": 3.1086244689504383e-15,
+            "200": 1.5543122344752192e-15
+          },
+          "max_rel_sigma": 9.202615106669044e-09,
+          "min_spatial_overlap": 0.9999999999386195,
+          "relative_reconstruction": 4.176559578971743e-15,
+          "max_rel_curve_difference": 0.0
+        },
+        "batch": {
+          "factor_sha256": "0efe9ca5f2ec5e29f42ef6c097230b2b2dcaa3c277943a5fff76ec6fefb094db",
+          "reverse_relative_difference": {
+            "139": 1.3322676295501878e-15,
+            "140": 3.3306690738754696e-15,
+            "171": 4.440892098500626e-16,
+            "172": 2.886579864025407e-15,
+            "200": 1.4432899320127035e-15
+          },
+          "max_rel_sigma": 9.459163612779868e-08,
+          "min_spatial_overlap": 0.9999999995248621,
+          "relative_reconstruction": 8.13458550047602e-15,
+          "max_rel_curve_difference": 0.0
+        },
+        "H": {
+          "factor_sha256": "d73d93461a68162a135a54ae586b73eba294d88d6827b0af3e25b6a714071a78",
+          "reverse_relative_difference": {
+            "139": 6.661338147750939e-16,
+            "140": 3.552713678800501e-15,
+            "153": 0.0,
+            "154": 1.1102230246251565e-15,
+            "200": 2.9976021664879227e-15
+          },
+          "max_rel_sigma": 9.82060260070737e-09,
+          "min_spatial_overlap": 0.9999999999905018,
+          "relative_reconstruction": 3.807470495258888e-15,
+          "max_rel_curve_difference": 0.0
+        }
+      }
+    },
+    "1226": {
+      "paths": {
+        "oa": {
+          "routes": {
+            "D": 36,
+            "H": 132
+          },
+          "requests": 83,
+          "changes": [
+            69
+          ],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        },
+        "explicit": {
+          "routes": {
+            "H": 168
+          },
+          "requests": 83,
+          "changes": [],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        }
+      },
+      "route_matches_original": true,
+      "trace_sha256": "aac40ece44d31056cce0af9dfb6b518dc65f3a059af4cc69fb6530bb6882a666",
+      "rows_sha256": "1fc47dd3a48e08760f17046e5a7b95c702ad0002128ef77367a5a54259933b2d",
+      "X_sha256": "ac7a245455e27a4d6e76688050563d849d65f666c44461fb0416e48c4ec58a9e",
+      "methods": {
+        "oa": {
+          "factor_sha256": "994a1cc2ad959151ea7c3d7583a8b4dfb8fcb415d64ede579a66b20bcb33d292",
+          "reverse_relative_difference": {
+            "120": 1.1102230246251565e-15,
+            "121": 5.551115123125783e-16,
+            "139": 2.886579864025407e-15,
+            "140": 4.440892098500626e-16,
+            "200": 2.4424906541753444e-15
+          },
+          "max_rel_sigma": 1.2187062751935248e-08,
+          "min_spatial_overlap": 0.9999999999891458,
+          "relative_reconstruction": 4.804723393711481e-15
+        },
+        "batch": {
+          "factor_sha256": "0ee46fee08bd61d948d996a63bff45bd255d677a0adfdb303ea9056b1c3d4349",
+          "reverse_relative_difference": {
+            "139": 6.661338147750939e-16,
+            "140": 7.771561172376096e-16,
+            "200": 2.220446049250313e-16
+          },
+          "max_rel_sigma": 1.015007328029357e-08,
+          "min_spatial_overlap": 0.9999999999895183,
+          "relative_reconstruction": 6.923845506190819e-15
+        },
+        "H": {
+          "factor_sha256": "92b887904139b725d651b7697ea66ed9acbea82d37e3c7148d0ac1442e97e13b",
+          "reverse_relative_difference": {
+            "139": 1.4432899320127035e-15,
+            "140": 3.3306690738754696e-16,
+            "171": 5.551115123125783e-16,
+            "172": 5.551115123125783e-16,
+            "200": 8.881784197001252e-16
+          },
+          "max_rel_sigma": 1.0462742190186944e-08,
+          "min_spatial_overlap": 0.9999999999985344,
+          "relative_reconstruction": 4.564888764298031e-15
+        }
+      }
+    },
+    "1227": {
+      "paths": {
+        "oa": {
+          "routes": {
+            "D": 36,
+            "H": 132
+          },
+          "requests": 83,
+          "changes": [
+            69
+          ],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        },
+        "explicit": {
+          "routes": {
+            "H": 168
+          },
+          "requests": 83,
+          "changes": [],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        }
+      },
+      "route_matches_original": true,
+      "trace_sha256": "349c3600f657f8f24b503d1302789a33646c6695388ef0c98fd3a241466449d8",
+      "rows_sha256": "5cc6950a84e985c656e2d85003c79e5a2e4e9854502953870f667ae3e07d44fb",
+      "X_sha256": "85a4f8babdeea7a9835f3a3d5736c121301c3284fe117617877668256ce587ec",
+      "methods": {
+        "oa": {
+          "factor_sha256": "0968eb85a400ccfca1521d1862960edb300e39bed2984bed73ab8231dd8cf012",
+          "reverse_relative_difference": {
+            "139": 4.440892098500626e-16,
+            "140": 2.55351295663786e-15,
+            "161": 0.0,
+            "162": 0.0,
+            "200": 8.881784197001252e-16
+          },
+          "max_rel_sigma": 9.806512211089097e-09,
+          "min_spatial_overlap": 0.9999999999697948,
+          "relative_reconstruction": 5.7815972249182255e-15
+        },
+        "batch": {
+          "factor_sha256": "e64674580cecb9d4e3b5e209c9b95d1a4ea8489e7a2e79ee41f4537503a06b9c",
+          "reverse_relative_difference": {
+            "139": 3.3306690738754696e-16,
+            "140": 5.551115123125783e-16,
+            "161": 6.661338147750939e-16,
+            "162": 1.7763568394002505e-15,
+            "200": 1.5543122344752192e-15
+          },
+          "max_rel_sigma": 2.2418795191220578e-08,
+          "min_spatial_overlap": 0.9999999999725737,
+          "relative_reconstruction": 6.965889341422048e-15
+        },
+        "H": {
+          "factor_sha256": "4b74d21c2b18949d4f97bb5f17d08a4f46ef9dbb880561d415dde67577578bfa",
+          "reverse_relative_difference": {
+            "139": 6.661338147750939e-16,
+            "140": 6.661338147750939e-16,
+            "167": 0.0,
+            "168": 2.4424906541753444e-15,
+            "200": 1.1102230246251565e-15
+          },
+          "max_rel_sigma": 1.0090132586321522e-08,
+          "min_spatial_overlap": 0.9999999999898677,
+          "relative_reconstruction": 3.79154037403876e-15
+        }
+      }
+    },
+    "1228": {
+      "paths": {
+        "oa": {
+          "routes": {
+            "D": 36,
+            "H": 132
+          },
+          "requests": 83,
+          "changes": [
+            69
+          ],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        },
+        "explicit": {
+          "routes": {
+            "H": 168
+          },
+          "requests": 83,
+          "changes": [],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        }
+      },
+      "route_matches_original": true,
+      "trace_sha256": "8e7c4a6a12eea0215cb1f5f55c2c48f012b480b554a28b7c7a2e000a4a2e7b41",
+      "rows_sha256": "4ac2c6f4f5ff30d08e4cb78b160334a06be6b126214bba567065672eea9ffb9d",
+      "X_sha256": "ac9aef48df667f843e46cd45e73c3a9749db5c0c27f9c665e94562908d1c19fe",
+      "methods": {
+        "oa": {
+          "factor_sha256": "20a9e3aa6a337a96e17352a121eaa0219cd7428ceab36b44fdc7d85c940c9051",
+          "reverse_relative_difference": {
+            "107": 4.440892098500626e-16,
+            "108": 1.3322676295501878e-15,
+            "139": 2.220446049250313e-16,
+            "140": 1.3322676295501878e-15,
+            "200": 2.7755575615628914e-15
+          },
+          "max_rel_sigma": 1.4005246468669263e-08,
+          "min_spatial_overlap": 0.9999999999897016,
+          "relative_reconstruction": 4.128509814373161e-15
+        },
+        "batch": {
+          "factor_sha256": "2adb2c0c1bfdb536a37d4597611fb184085d95c8a473086bae0015435f30acb3",
+          "reverse_relative_difference": {
+            "139": 0.0,
+            "140": 6.661338147750939e-16,
+            "161": 6.661338147750939e-16,
+            "162": 3.3306690738754696e-16,
+            "200": 1.9984014443252818e-15
+          },
+          "max_rel_sigma": 6.201126173686344e-08,
+          "min_spatial_overlap": 0.9999999999035413,
+          "relative_reconstruction": 6.940309351061053e-15
+        },
+        "H": {
+          "factor_sha256": "4d1723b1dd307a018daa4b544728888eaa6b4ef624e3a159fb0492b06984e07b",
+          "reverse_relative_difference": {
+            "139": 1.1102230246251565e-15,
+            "140": 1.3322676295501878e-15,
+            "160": 2.220446049250313e-16,
+            "161": 1.3322676295501878e-15,
+            "200": 1.5543122344752192e-15
+          },
+          "max_rel_sigma": 8.35587233427589e-09,
+          "min_spatial_overlap": 0.9999999999774523,
+          "relative_reconstruction": 4.256571811930553e-15
+        }
+      }
+    },
+    "1229": {
+      "paths": {
+        "oa": {
+          "routes": {
+            "D": 36,
+            "H": 132
+          },
+          "requests": 83,
+          "changes": [
+            69
+          ],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        },
+        "explicit": {
+          "routes": {
+            "H": 168
+          },
+          "requests": 83,
+          "changes": [],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        }
+      },
+      "route_matches_original": true,
+      "trace_sha256": "d60b56a3971e0c84593a867bc2703964ef24c2f6bebc210cae2e09ade29d2b07",
+      "rows_sha256": "dd0c2456332d83fcbd3bfd6c62cf124af85b7207560c8894da22c82b1bad4648",
+      "X_sha256": "d873c2b30f873dc7d9aa6e346249d4d72fac6a4d0490a871e1a28c87999ae3a7",
+      "methods": {
+        "oa": {
+          "factor_sha256": "b354e02435ba41c1483aedc6456671e8935d5f1ff9501c45998331c3aab9dcc1",
+          "reverse_relative_difference": {
+            "139": 1.2212453270876722e-15,
+            "140": 1.9984014443252818e-15,
+            "143": 7.771561172376096e-16,
+            "144": 0.0,
+            "200": 3.552713678800501e-15
+          },
+          "max_rel_sigma": 1.464880152132964e-08,
+          "min_spatial_overlap": 0.9999999999948651,
+          "relative_reconstruction": 5.8901974770395926e-15
+        },
+        "batch": {
+          "factor_sha256": "976835aa5922ef858e41f19828d9132d386cf3d7a858d9a30b59498975a32706",
+          "reverse_relative_difference": {
+            "139": 7.771561172376096e-16,
+            "140": 0.0,
+            "187": 0.0,
+            "188": 6.661338147750939e-16,
+            "200": 6.661338147750939e-16
+          },
+          "max_rel_sigma": 1.2956007349676189e-08,
+          "min_spatial_overlap": 0.9999999999777598,
+          "relative_reconstruction": 6.79546830552998e-15
+        },
+        "H": {
+          "factor_sha256": "48b813055140da3c6b1b0a159d83a3f157218df0403c9a8b58818bfca31583e4",
+          "reverse_relative_difference": {
+            "139": 4.440892098500626e-16,
+            "140": 8.881784197001252e-16,
+            "167": 1.1102230246251565e-16,
+            "168": 2.220446049250313e-16,
+            "200": 1.1102230246251565e-15
+          },
+          "max_rel_sigma": 1.0671376325351649e-08,
+          "min_spatial_overlap": 0.9999999999952639,
+          "relative_reconstruction": 3.970965456564395e-15
+        }
+      }
+    },
+    "1230": {
+      "paths": {
+        "oa": {
+          "routes": {
+            "D": 36,
+            "H": 132
+          },
+          "requests": 83,
+          "changes": [
+            69
+          ],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        },
+        "explicit": {
+          "routes": {
+            "H": 168
+          },
+          "requests": 83,
+          "changes": [],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        }
+      },
+      "route_matches_original": true,
+      "trace_sha256": "fd3e3f12fb5f987eb8e8e09b99cfb7e963a7fee0b8e44ba6e1a893f5327a821f",
+      "rows_sha256": "f78ce7e151f95b1b5906efac188ea0d08b2f821a36e6b924b4b3b1e4d4f75e6a",
+      "X_sha256": "8465a507a04a4766455a6e241352ae61057fa16b979df987a6f4b0bab6af18a1",
+      "methods": {
+        "oa": {
+          "factor_sha256": "1b299e684c7f103d3f9b94ce891eb4f0b8d072c6539a0bbc66c1fd02e58159a9",
+          "reverse_relative_difference": {
+            "139": 4.440892098500626e-16,
+            "140": 3.9968028886505635e-15,
+            "200": 1.4432899320127035e-15
+          },
+          "max_rel_sigma": 1.163764271221109e-08,
+          "min_spatial_overlap": 0.9999999999410654,
+          "relative_reconstruction": 4.71079248224744e-15
+        },
+        "batch": {
+          "factor_sha256": "eb949da596ebb322997fdd60ea52129dbb9f8a955e4316bef756b6a5de1c0d48",
+          "reverse_relative_difference": {
+            "139": 2.220446049250313e-16,
+            "140": 1.2212453270876722e-15,
+            "187": 7.771561172376096e-16,
+            "188": 7.771561172376096e-16,
+            "200": 2.1094237467877974e-15
+          },
+          "max_rel_sigma": 3.183834352089632e-08,
+          "min_spatial_overlap": 0.9999999999883685,
+          "relative_reconstruction": 6.820276713690887e-15
+        },
+        "H": {
+          "factor_sha256": "98dea0bcf7b4898585981cc2c49346d330a54bf2023ac134203008bb742c5ed7",
+          "reverse_relative_difference": {
+            "139": 0.0,
+            "140": 0.0,
+            "200": 2.4424906541753444e-15
+          },
+          "max_rel_sigma": 1.6826481607140616e-08,
+          "min_spatial_overlap": 0.9999999999774098,
+          "relative_reconstruction": 4.967372666891748e-15
+        }
+      }
+    },
+    "1231": {
+      "paths": {
+        "oa": {
+          "routes": {
+            "D": 36,
+            "H": 132
+          },
+          "requests": 83,
+          "changes": [
+            69
+          ],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        },
+        "explicit": {
+          "routes": {
+            "H": 168
+          },
+          "requests": 83,
+          "changes": [],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        }
+      },
+      "route_matches_original": true,
+      "trace_sha256": "1e8102651bc0f68f0c26efc5128740c601f1d7f5142ee9a6c4d376aaaf67ad75",
+      "rows_sha256": "519c74e1abb9530e94f8cab9da5b571dc5a15f88e98918bd4f3eb6adb7b0c6fb",
+      "X_sha256": "71e8eba6f2b35030626f0e5a5792110509af7963d0a3a3b28c5950abf7a62394",
+      "methods": {
+        "oa": {
+          "factor_sha256": "292528d5949a27fb0642d931941858de42e5762e084f895cc8ccce70e1cbdb28",
+          "reverse_relative_difference": {
+            "139": 4.440892098500626e-16,
+            "140": 3.3306690738754696e-16,
+            "171": 8.881784197001252e-16,
+            "172": 2.886579864025407e-15,
+            "200": 1.1102230246251565e-15
+          },
+          "max_rel_sigma": 1.0767493414233689e-08,
+          "min_spatial_overlap": 0.9999999999964295,
+          "relative_reconstruction": 5.44158420449083e-15
+        },
+        "batch": {
+          "factor_sha256": "0f74a5c1dbc1dfa1e17f4496341c64fef487e8fa25f564f89ed8b8d4f97d8e17",
+          "reverse_relative_difference": {
+            "139": 8.881784197001252e-16,
+            "140": 2.220446049250313e-16,
+            "200": 2.220446049250313e-16
+          },
+          "max_rel_sigma": 1.0475383349111572e-08,
+          "min_spatial_overlap": 0.9999999999517862,
+          "relative_reconstruction": 6.980631699085397e-15
+        },
+        "H": {
+          "factor_sha256": "76c0149432b74d4c75092586e0a51ce70dd1d027a16421b7e86119f30df98f11",
+          "reverse_relative_difference": {
+            "139": 1.1102230246251565e-16,
+            "140": 2.6645352591003757e-15,
+            "200": 8.881784197001252e-16
+          },
+          "max_rel_sigma": 9.9089393384398e-09,
+          "min_spatial_overlap": 0.9999999999619218,
+          "relative_reconstruction": 5.2211695170425704e-15
+        }
+      }
+    },
+    "1232": {
+      "paths": {
+        "oa": {
+          "routes": {
+            "D": 36,
+            "H": 132
+          },
+          "requests": 83,
+          "changes": [
+            69
+          ],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        },
+        "explicit": {
+          "routes": {
+            "H": 168
+          },
+          "requests": 83,
+          "changes": [],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        }
+      },
+      "route_matches_original": true,
+      "trace_sha256": "aed1921be0cd0b10daab10b2244fb884fba5879e401d17a97bc2769347459a22",
+      "rows_sha256": "1882e9ab0110fe2f9a24ec83cf789bb93a82a236f99c7340ac3698244fc93ed9",
+      "X_sha256": "a0da502758536977cead05b03cc248d1123d94101b538efe133144900eb726c1",
+      "methods": {
+        "oa": {
+          "factor_sha256": "a368e85502e845772ba2fcec02452f72ee80ef414941796ee6ec6a453305ec9f",
+          "reverse_relative_difference": {
+            "139": 1.1102230246251565e-16,
+            "140": 1.1102230246251565e-15,
+            "153": 2.220446049250313e-16,
+            "154": 2.886579864025407e-15,
+            "200": 2.886579864025407e-15
+          },
+          "max_rel_sigma": 8.991277627127223e-09,
+          "min_spatial_overlap": 0.9999999999762135,
+          "relative_reconstruction": 4.9740024286028724e-15
+        },
+        "batch": {
+          "factor_sha256": "656110badb0705e2a5a61563f7ef989a577108990f6ff6839dabb7cd82db95f8",
+          "reverse_relative_difference": {
+            "139": 1.887379141862766e-15,
+            "140": 1.1102230246251565e-15,
+            "171": 4.440892098500626e-16,
+            "172": 6.661338147750939e-16,
+            "200": 8.881784197001252e-16
+          },
+          "max_rel_sigma": 3.681544076425222e-08,
+          "min_spatial_overlap": 0.999999999986674,
+          "relative_reconstruction": 6.9566493882057785e-15
+        },
+        "H": {
+          "factor_sha256": "58ba2221882d56db6fd5f68669f06df158714e7a8a815e359e739407183bc56e",
+          "reverse_relative_difference": {
+            "139": 3.3306690738754696e-16,
+            "140": 1.3322676295501878e-15,
+            "166": 8.881784197001252e-16,
+            "167": 0.0,
+            "200": 8.881784197001252e-16
+          },
+          "max_rel_sigma": 1.1685502286823161e-08,
+          "min_spatial_overlap": 0.9999999999952999,
+          "relative_reconstruction": 3.898161421156677e-15
+        }
+      }
+    },
+    "1233": {
+      "paths": {
+        "oa": {
+          "routes": {
+            "D": 36,
+            "H": 132
+          },
+          "requests": 83,
+          "changes": [
+            69
+          ],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        },
+        "explicit": {
+          "routes": {
+            "H": 168
+          },
+          "requests": 83,
+          "changes": [],
+          "repairs": [],
+          "root_retry": [],
+          "dense_core": []
+        }
+      },
+      "route_matches_original": true,
+      "trace_sha256": "993adfb20f07164bfd5b0ff6d3fff597fffaa2b7120b369987602027d4036694",
+      "rows_sha256": "1de10239ed600620410546bec7725a1695d9ff7ebbd3492110df346011b84b50",
+      "X_sha256": "eba04b431a56fd8c38e0f5c6e60d8dc8771e6e150387067b8bd20a6d1d42570b",
+      "methods": {
+        "oa": {
+          "factor_sha256": "439f08df2b40dd7d6b7f9a2a08b493baa91eb3d3f6ad32e4f3033fbaf262e230",
+          "reverse_relative_difference": {
+            "139": 3.3306690738754696e-16,
+            "140": 1.5543122344752192e-15,
+            "171": 3.3306690738754696e-16,
+            "172": 1.9984014443252818e-15,
+            "200": 2.220446049250313e-15
+          },
+          "max_rel_sigma": 9.716950402058028e-09,
+          "min_spatial_overlap": 0.9999999999903822,
+          "relative_reconstruction": 4.085972701284113e-15
+        },
+        "batch": {
+          "factor_sha256": "8ddeb0f8ad6691c0503d9aa5ecbf2b54b5800754645edf19934bd6608342a521",
+          "reverse_relative_difference": {
+            "139": 7.771561172376096e-16,
+            "140": 7.771561172376096e-16,
+            "166": 6.661338147750939e-16,
+            "167": 2.220446049250313e-16,
+            "200": 1.3322676295501878e-15
+          },
+          "max_rel_sigma": 1.2814803385567155e-08,
+          "min_spatial_overlap": 0.9999999999947149,
+          "relative_reconstruction": 6.7594543016892445e-15
+        },
+        "H": {
+          "factor_sha256": "506506dc4b3c0a388d9234ec43e4776dcdd694092ffa34bbb1fec69b7f48d753",
+          "reverse_relative_difference": {
+            "139": 4.440892098500626e-16,
+            "140": 1.1102230246251565e-16,
+            "184": 6.661338147750939e-16,
+            "185": 3.3306690738754696e-16,
+            "200": 6.661338147750939e-16
+          },
+          "max_rel_sigma": 8.230097968069275e-09,
+          "min_spatial_overlap": 0.9999999999854159,
+          "relative_reconstruction": 3.945985267149137e-15
+        }
+      }
+    }
+  }
+}

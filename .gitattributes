@@ -6,3 +6,4 @@ inputs/** binary
 *.npy binary
 *.pdf binary
 *.png binary
+numerical/** -text

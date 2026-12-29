@@ -1,0 +1,20 @@
+# Controls on the 200-column wake
+
+These deterministic diagnostics keep the original velocity and pressure fields. They do not remeasure runtime. The batch runs use Apple Accelerate with a single BLAS thread and optimal workspace queries. Use the same Apple Silicon development environment, Python dependencies and exact OA-iSVD v1.0.0 source as for the main analysis.
+
+Use the top-level run.py driver. The shell scripts require the paths and numerical environment supplied by that driver.
+
+## Tables
+
+- **controls.csv** reports velocity reconstruction, vector diagnostics and pressure-map relative spectral differences at ranks 20, 127, 128, 129 and 200. Direct DGESDD reproduces the three original factors byte for byte. HH is explicit DGEQRF/DORGQR followed by the named SVD of the triangular factor. Its DGESDD temporal vectors and singular values equal those of the batch call. CGS2 uses two classical Gram–Schmidt projection passes per column starting at column one. This separate batch control normalizes by multiplication with the reciprocal of the residual norm. The archived H appends divide by the norm. A zero in q_err or qgram indicates no separate QR diagnostic on that row. The 180-fractional-bit coefficient differences are formed before conversion to floating point. The products of P with those small differences, QR reductions and final norms use binary64. The main all-rank audit independently retains integer products with P.
+- **permutations.csv** applies the same eight NumPy default_rng row permutations to all three methods. Index k uses seed 1226+k. The SVD factors are mapped back to the original row order, leaving pressure and time order fixed. **permutation_summary.csv** groups the paired results. These are eight order changes on one matrix, not statistically independent flow records. Only the batch-only diagnostic in controls.csv reorders columns, restoring W to the original order.
+- **projection.csv** decomposes a signed projection of each stored right singular vector onto a neighboring reference direction. **pathway.csv** applies this decomposition to OA and H at their actual terminal factors. **reduced.csv** reports a control in which a single DGESDD decomposition is applied to the reconstructed coordinates and the spatial vectors lifted via the recorded basis.
+- **trace.cc** verifies that OA uses D from the 32-column start through 68 and H for the following 132 appends. H uses 168 appends after the same initialization. The final factors match their original binary files. Two passes of projection recover each appended coordinate column and reproduce the stored spatial basis exactly. The matrix Z used for diagnostics concatenates an initial block ΣVᵀ, the subsequent projected columns and their residual norms. H does not have to store this matrix. The suffix exactprefix retains the initial products exactly. The suffix formed rounds the products to binary64. The suffix formed_DGESDD decomposes the latter coordinates once. Both pathway matrices contain contributions from their respective initializations.
+
+## Signed component check
+
+Let G = XᵀX, C = ZᵀZ and use Z = R for a batch QR. Let v be the neighboring reference direction, μ its Rayleigh quotient, w the computed temporal mode, and λ its squared computed singular value. For λ ≠ μ the following identity holds.
+
+    vᵀw = [vᵀ(C−G)w + vᵀ(λI−C)w + vᵀ(G−μI)w] / (λ−μ).
+
+The three signed terms divided by the same gap are from_R, from_spectral and reference_residual. The first term includes all decisions affecting the reconstructed coordinates, including the initial block. The second measures the remaining spectral residual of these coordinates. The third accounts for imperfect numerical reference vectors. The stored reference direction is represented by a fixed-point column of VΣ⁻¹ scaled by the reference singular value. Dot products and differences are accumulated with integers before final scaling. This decomposition concerns a single temporal direction, not a decomposition of the pressure-map norm. The signs correspond to common reference sign alignment.

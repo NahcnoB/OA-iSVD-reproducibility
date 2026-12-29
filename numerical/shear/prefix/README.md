@@ -1,0 +1,13 @@
+# Independent singular-value check at the requested prefixes
+
+Run from the root of the extracted numerical supplement after the shear replay described in shear/README.md. Set SHEAR_RESULTS to the output of shear/reproduce.py. The last two inputs enable the independent final comparison and the CGS2 check. The output directory must be new.
+
+    python3 -B shear/prefix/run.py "$SHEAR_RESULTS/X.bin" "$SHEAR_RESULTS/factors/spectra.csv" NEW_OUT "$SHEAR_RESULTS/high.npz" "$SHEAR_RESULTS/cgs.bin"
+
+Dependencies on the test system were macOS, a C++17 compiler and SDK from Xcode, Homebrew GMP 6.3.0 and MPFR 4.2.1, and Python with NumPy. No installer runs. The two eigensolutions are serial and use no online singular values as starting information. The code reads 200 columns of 4096 binary64 entries each, in little-endian column order. The schedule starts with 32 fields and then uses 36 updates per block at intervals 1, 2, 4, 3 and 24 more updates at interval 3. The 83 requests cover 7930 singular values in total.
+
+Following the integer Gram and tridiagonal reduction strategy of the archived reference implementation, the independent code scales the input by a common power of two and forms each Gram entry as an exact GMP integer sum of products. For the shear record, scaling by 2^89 suffices and the largest integer Gram entry has 187 bits. Conversion to MPFR is checked for exactness. Each leading principal submatrix is reduced by Householder reflections. Sturm counts bisect each eigenvalue to a bracket with width no more than 2^-104 times the upper endpoint. Square roots are written with 32 significant decimal digits. The first pass uses 192 bits. The second uses 256 bits and reverses both row and column order within each prefix. Agreement is an empirical cross-check, not an interval bound on tridiagonalization roundoff.
+
+- sigma.csv and sigma_reverse.csv give the two reference spectra in decreasing order within each prefix.
+- errors.csv reports the maximum of the absolute relative singular-value errors, the associated mode and the comparison with the unchanged threshold of 1e-10. The supplementary column scaled_max_abs normalizes the largest absolute singular-value discrepancy by the first reference singular value. It does not define eligibility.
+- summary.json includes the two-pass discrepancy and comparison to the separately computed 70-digit reference at 200 columns if supplied. Input spectra are parsed as binary64 values before conversion to decimal for error evaluation. CGS2 is checked only at 200 columns. Only the singular-value test was extended beyond the planned final-factor comparison in this auxiliary check.

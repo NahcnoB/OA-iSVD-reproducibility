@@ -1,0 +1,802 @@
+{
+  "1": {
+    "relative_residual": 1.1952369117458302e-70,
+    "unit_defect": 2.7167037236480137e-71
+  },
+  "2": {
+    "relative_residual": 1.8249687149273797e-70,
+    "unit_defect": 5.4334074472960274e-71
+  },
+  "3": {
+    "relative_residual": 2.739026689818026e-70,
+    "unit_defect": 4.527839539413356e-71
+  },
+  "4": {
+    "relative_residual": 4.2643053860501207e-69,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "5": {
+    "relative_residual": 1.623098756151024e-69,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "6": {
+    "relative_residual": 2.272404018365491e-68,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "7": {
+    "relative_residual": 1.3165246729027984e-68,
+    "unit_defect": 5.4334074472960274e-71
+  },
+  "8": {
+    "relative_residual": 1.4366992223751077e-67,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "9": {
+    "relative_residual": 1.0793098056594635e-67,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "10": {
+    "relative_residual": 9.180641146429709e-67,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "11": {
+    "relative_residual": 7.701829020963249e-67,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "12": {
+    "relative_residual": 5.116455654357213e-66,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "13": {
+    "relative_residual": 2.0327248612096336e-66,
+    "unit_defect": 2.7167037236480137e-71
+  },
+  "14": {
+    "relative_residual": 1.4719837392341022e-65,
+    "unit_defect": 9.055679078826712e-72
+  },
+  "15": {
+    "relative_residual": 9.014303761688975e-66,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "16": {
+    "relative_residual": 4.496730173728842e-65,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "17": {
+    "relative_residual": 7.103531164378344e-65,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "18": {
+    "relative_residual": 2.05366523810008e-64,
+    "unit_defect": 1.8111358157653425e-70
+  },
+  "19": {
+    "relative_residual": 2.0877262129013425e-64,
+    "unit_defect": 1.6300222341888082e-70
+  },
+  "20": {
+    "relative_residual": 7.724426928507034e-64,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "21": {
+    "relative_residual": 5.234166885562795e-64,
+    "unit_defect": 1.8111358157653425e-70
+  },
+  "22": {
+    "relative_residual": 2.029625067388735e-63,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "23": {
+    "relative_residual": 5.59619907247933e-63,
+    "unit_defect": 1.0866814894592055e-70
+  },
+  "24": {
+    "relative_residual": 1.3446615546352416e-62,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "25": {
+    "relative_residual": 2.811359681917123e-62,
+    "unit_defect": 5.4334074472960274e-71
+  },
+  "26": {
+    "relative_residual": 1.3560239770874116e-61,
+    "unit_defect": 8.150111170944041e-71
+  },
+  "27": {
+    "relative_residual": 8.811554812117471e-62,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "28": {
+    "relative_residual": 1.5245372632074146e-61,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "29": {
+    "relative_residual": 5.9580945422514396e-61,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "30": {
+    "relative_residual": 5.672574987094228e-60,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "31": {
+    "relative_residual": 2.3863809119574006e-60,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "32": {
+    "relative_residual": 1.4200376028456485e-59,
+    "unit_defect": 3.078930886801082e-70
+  },
+  "33": {
+    "relative_residual": 1.1229005538202533e-59,
+    "unit_defect": 4.346725957836822e-70
+  },
+  "34": {
+    "relative_residual": 7.791171465570063e-60,
+    "unit_defect": 4.165612376260288e-70
+  },
+  "35": {
+    "relative_residual": 4.376634187839686e-59,
+    "unit_defect": 2.5355901420714795e-70
+  },
+  "36": {
+    "relative_residual": 7.765187647911054e-59,
+    "unit_defect": 2.3544765604949452e-70
+  },
+  "37": {
+    "relative_residual": 3.4447963232444317e-59,
+    "unit_defect": 1.0866814894592055e-70
+  },
+  "38": {
+    "relative_residual": 5.206945792783881e-59,
+    "unit_defect": 1.2677950710357397e-70
+  },
+  "39": {
+    "relative_residual": 1.266386369174909e-58,
+    "unit_defect": 2.897817305224548e-70
+  },
+  "40": {
+    "relative_residual": 9.033429203340425e-59,
+    "unit_defect": 1.8111358157653425e-70
+  },
+  "41": {
+    "relative_residual": 1.4544300953649194e-58,
+    "unit_defect": 1.6300222341888082e-70
+  },
+  "42": {
+    "relative_residual": 2.0098638701040346e-58,
+    "unit_defect": 2.897817305224548e-70
+  },
+  "43": {
+    "relative_residual": 1.470986674445963e-58,
+    "unit_defect": 3.622271631530685e-70
+  },
+  "44": {
+    "relative_residual": 1.205905111250211e-58,
+    "unit_defect": 2.5355901420714795e-70
+  },
+  "45": {
+    "relative_residual": 3.2094769690486506e-58,
+    "unit_defect": 4.165612376260288e-70
+  },
+  "46": {
+    "relative_residual": 1.4998144048344148e-58,
+    "unit_defect": 5.252293865719493e-70
+  },
+  "47": {
+    "relative_residual": 3.485962025227999e-58,
+    "unit_defect": 2.173362978918411e-70
+  },
+  "48": {
+    "relative_residual": 2.2765448414170403e-58,
+    "unit_defect": 0.0
+  },
+  "49": {
+    "relative_residual": 1.678247087492169e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "50": {
+    "relative_residual": 2.072161122317093e-58,
+    "unit_defect": 1.8111358157653425e-70
+  },
+  "51": {
+    "relative_residual": 6.332942993886326e-58,
+    "unit_defect": 3.2600444683776165e-70
+  },
+  "52": {
+    "relative_residual": 1.0167876790343102e-58,
+    "unit_defect": 3.803385213107219e-70
+  },
+  "53": {
+    "relative_residual": 1.8827607194836848e-58,
+    "unit_defect": 2.897817305224548e-70
+  },
+  "54": {
+    "relative_residual": 5.7490704136349545e-58,
+    "unit_defect": 3.9844987946837534e-70
+  },
+  "55": {
+    "relative_residual": 6.891388064075396e-59,
+    "unit_defect": 4.527839539413356e-70
+  },
+  "56": {
+    "relative_residual": 2.6503951014255673e-58,
+    "unit_defect": 3.9844987946837534e-70
+  },
+  "57": {
+    "relative_residual": 1.7108004121657724e-58,
+    "unit_defect": 1.9922493973418767e-70
+  },
+  "58": {
+    "relative_residual": 1.7001466558975142e-58,
+    "unit_defect": 2.3544765604949452e-70
+  },
+  "59": {
+    "relative_residual": 3.6425622209068164e-58,
+    "unit_defect": 3.9844987946837534e-70
+  },
+  "60": {
+    "relative_residual": 3.818072889496076e-58,
+    "unit_defect": 3.622271631530685e-70
+  },
+  "61": {
+    "relative_residual": 4.07367301412918e-58,
+    "unit_defect": 2.897817305224548e-70
+  },
+  "62": {
+    "relative_residual": 3.963764187779013e-58,
+    "unit_defect": 3.2600444683776165e-70
+  },
+  "63": {
+    "relative_residual": 5.748915829544446e-58,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "64": {
+    "relative_residual": 8.709559040641486e-59,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "65": {
+    "relative_residual": 1.5587948355401803e-58,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "66": {
+    "relative_residual": 1.977783347817788e-58,
+    "unit_defect": 2.7167037236480137e-70
+  },
+  "67": {
+    "relative_residual": 5.194615852134959e-59,
+    "unit_defect": 3.9844987946837534e-70
+  },
+  "68": {
+    "relative_residual": 1.6286986118099256e-58,
+    "unit_defect": 4.165612376260288e-70
+  },
+  "69": {
+    "relative_residual": 2.453922663061382e-58,
+    "unit_defect": 1.9922493973418767e-70
+  },
+  "70": {
+    "relative_residual": 8.743018752901838e-58,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "71": {
+    "relative_residual": 5.108968096677819e-58,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "72": {
+    "relative_residual": 2.3498261346936022e-58,
+    "unit_defect": 2.5355901420714795e-70
+  },
+  "73": {
+    "relative_residual": 1.5457096409124026e-58,
+    "unit_defect": 3.803385213107219e-70
+  },
+  "74": {
+    "relative_residual": 2.8514454062383644e-58,
+    "unit_defect": 3.2600444683776165e-70
+  },
+  "75": {
+    "relative_residual": 2.8072289250569182e-58,
+    "unit_defect": 1.6300222341888082e-70
+  },
+  "76": {
+    "relative_residual": 2.8641262674721434e-58,
+    "unit_defect": 1.0866814894592055e-70
+  },
+  "77": {
+    "relative_residual": 6.673335903428331e-58,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "78": {
+    "relative_residual": 2.1470866464788574e-58,
+    "unit_defect": 2.5355901420714795e-70
+  },
+  "79": {
+    "relative_residual": 5.114129609267331e-58,
+    "unit_defect": 4.7089531209898904e-70
+  },
+  "80": {
+    "relative_residual": 9.938663148695322e-58,
+    "unit_defect": 2.5355901420714795e-70
+  },
+  "81": {
+    "relative_residual": 1.0115119341559038e-58,
+    "unit_defect": 1.2677950710357397e-70
+  },
+  "82": {
+    "relative_residual": 9.131492630721929e-58,
+    "unit_defect": 1.9922493973418767e-70
+  },
+  "83": {
+    "relative_residual": 5.515939934364705e-58,
+    "unit_defect": 1.8111358157653425e-70
+  },
+  "84": {
+    "relative_residual": 3.292288322745554e-58,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "85": {
+    "relative_residual": 1.4168409412162838e-58,
+    "unit_defect": 1.8111358157653425e-70
+  },
+  "86": {
+    "relative_residual": 2.871622641172056e-58,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "87": {
+    "relative_residual": 1.5455181733852168e-58,
+    "unit_defect": 1.6300222341888082e-70
+  },
+  "88": {
+    "relative_residual": 2.9787406552836507e-58,
+    "unit_defect": 3.622271631530685e-70
+  },
+  "89": {
+    "relative_residual": 6.082901923113438e-58,
+    "unit_defect": 4.165612376260288e-70
+  },
+  "90": {
+    "relative_residual": 2.6105595647653527e-58,
+    "unit_defect": 3.078930886801082e-70
+  },
+  "91": {
+    "relative_residual": 4.876645120843143e-58,
+    "unit_defect": 2.173362978918411e-70
+  },
+  "92": {
+    "relative_residual": 3.3349849929515206e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "93": {
+    "relative_residual": 6.366340899232314e-59,
+    "unit_defect": 2.897817305224548e-70
+  },
+  "94": {
+    "relative_residual": 2.1933485428998e-58,
+    "unit_defect": 3.078930886801082e-70
+  },
+  "95": {
+    "relative_residual": 6.349429586800127e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "96": {
+    "relative_residual": 1.0607637125384272e-58,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "97": {
+    "relative_residual": 8.235990546950141e-58,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "98": {
+    "relative_residual": 4.6427060767764e-58,
+    "unit_defect": 1.8111358157653425e-70
+  },
+  "99": {
+    "relative_residual": 7.482526043263326e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "100": {
+    "relative_residual": 9.88885292707331e-58,
+    "unit_defect": 3.441158049954151e-70
+  },
+  "101": {
+    "relative_residual": 7.192073155547944e-58,
+    "unit_defect": 1.9922493973418767e-70
+  },
+  "102": {
+    "relative_residual": 1.396433550948629e-58,
+    "unit_defect": 5.4334074472960274e-71
+  },
+  "103": {
+    "relative_residual": 5.437393403426688e-58,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "104": {
+    "relative_residual": 2.8472699821508934e-58,
+    "unit_defect": 1.2677950710357397e-70
+  },
+  "105": {
+    "relative_residual": 7.60644778121467e-58,
+    "unit_defect": 5.4334074472960274e-71
+  },
+  "106": {
+    "relative_residual": 2.133423063603486e-58,
+    "unit_defect": 1.9922493973418767e-70
+  },
+  "107": {
+    "relative_residual": 7.771522680547642e-58,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "108": {
+    "relative_residual": 3.25424700967489e-58,
+    "unit_defect": 1.2677950710357397e-70
+  },
+  "109": {
+    "relative_residual": 3.784300173104326e-58,
+    "unit_defect": 1.6300222341888082e-70
+  },
+  "110": {
+    "relative_residual": 1.5047710470323454e-58,
+    "unit_defect": 2.173362978918411e-70
+  },
+  "111": {
+    "relative_residual": 4.2072993685882094e-58,
+    "unit_defect": 2.3544765604949452e-70
+  },
+  "112": {
+    "relative_residual": 4.91951124010527e-58,
+    "unit_defect": 1.2677950710357397e-70
+  },
+  "113": {
+    "relative_residual": 6.88351576670986e-58,
+    "unit_defect": 1.2677950710357397e-70
+  },
+  "114": {
+    "relative_residual": 7.12486586630898e-58,
+    "unit_defect": 2.5355901420714795e-70
+  },
+  "115": {
+    "relative_residual": 2.0036161240405117e-58,
+    "unit_defect": 1.8111358157653425e-70
+  },
+  "116": {
+    "relative_residual": 1.1779281246907749e-57,
+    "unit_defect": 2.5355901420714795e-70
+  },
+  "117": {
+    "relative_residual": 2.19337717414566e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "118": {
+    "relative_residual": 6.378882185415633e-58,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "119": {
+    "relative_residual": 2.337277483747055e-58,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "120": {
+    "relative_residual": 5.0592404124306824e-58,
+    "unit_defect": 1.0866814894592055e-70
+  },
+  "121": {
+    "relative_residual": 2.651290850294498e-58,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "122": {
+    "relative_residual": 3.969423804879164e-58,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "123": {
+    "relative_residual": 3.3817541787544086e-58,
+    "unit_defect": 1.0866814894592055e-70
+  },
+  "124": {
+    "relative_residual": 3.204316292223742e-58,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "125": {
+    "relative_residual": 2.2552718089812635e-58,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "126": {
+    "relative_residual": 5.282126090866509e-58,
+    "unit_defect": 1.0866814894592055e-70
+  },
+  "127": {
+    "relative_residual": 7.062549369991091e-59,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "128": {
+    "relative_residual": 6.528941255769823e-58,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "129": {
+    "relative_residual": 5.403638838455647e-58,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "130": {
+    "relative_residual": 1.0708885533889703e-57,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "131": {
+    "relative_residual": 3.036108448799116e-58,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "132": {
+    "relative_residual": 3.608962291978805e-58,
+    "unit_defect": 1.6300222341888082e-70
+  },
+  "133": {
+    "relative_residual": 2.9418118129362015e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "134": {
+    "relative_residual": 4.0847479564925816e-58,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "135": {
+    "relative_residual": 8.498859187781537e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "136": {
+    "relative_residual": 3.0436433099339343e-58,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "137": {
+    "relative_residual": 3.140054592027224e-58,
+    "unit_defect": 0.0
+  },
+  "138": {
+    "relative_residual": 2.9611671270890736e-58,
+    "unit_defect": 2.7167037236480137e-71
+  },
+  "139": {
+    "relative_residual": 1.5349073321939399e-58,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "140": {
+    "relative_residual": 7.954715562712751e-59,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "141": {
+    "relative_residual": 2.1755258374809162e-58,
+    "unit_defect": 5.4334074472960274e-71
+  },
+  "142": {
+    "relative_residual": 2.238146831384576e-58,
+    "unit_defect": 5.4334074472960274e-71
+  },
+  "143": {
+    "relative_residual": 2.2097237609388822e-58,
+    "unit_defect": 9.055679078826712e-72
+  },
+  "144": {
+    "relative_residual": 4.279750086949302e-58,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "145": {
+    "relative_residual": 3.1446533391655944e-58,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "146": {
+    "relative_residual": 6.959419476053174e-58,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "147": {
+    "relative_residual": 4.718487110872032e-58,
+    "unit_defect": 0.0
+  },
+  "148": {
+    "relative_residual": 4.481127607148936e-58,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "149": {
+    "relative_residual": 3.617544800216367e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "150": {
+    "relative_residual": 4.051852386561025e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "151": {
+    "relative_residual": 3.412426894586611e-58,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "152": {
+    "relative_residual": 4.9568922696963595e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "153": {
+    "relative_residual": 6.066113796259912e-58,
+    "unit_defect": 5.4334074472960274e-71
+  },
+  "154": {
+    "relative_residual": 8.132511596560022e-58,
+    "unit_defect": 5.4334074472960274e-71
+  },
+  "155": {
+    "relative_residual": 3.9278867356083724e-58,
+    "unit_defect": 9.055679078826712e-72
+  },
+  "156": {
+    "relative_residual": 5.005016478105224e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "157": {
+    "relative_residual": 3.9284199931946385e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "158": {
+    "relative_residual": 3.347743916961744e-58,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "159": {
+    "relative_residual": 1.9797540752507417e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "160": {
+    "relative_residual": 6.264733771025112e-58,
+    "unit_defect": 1.8111358157653425e-70
+  },
+  "161": {
+    "relative_residual": 5.165800885765464e-58,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "162": {
+    "relative_residual": 6.704131464595637e-58,
+    "unit_defect": 3.622271631530685e-71
+  },
+  "163": {
+    "relative_residual": 3.688807028171979e-58,
+    "unit_defect": 7.24454326306137e-71
+  },
+  "164": {
+    "relative_residual": 1.137306529492945e-57,
+    "unit_defect": 1.0866814894592055e-70
+  },
+  "165": {
+    "relative_residual": 4.696322145256992e-58,
+    "unit_defect": 1.6300222341888082e-70
+  },
+  "166": {
+    "relative_residual": 1.3354847192598448e-57,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "167": {
+    "relative_residual": 6.376433354219837e-58,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "168": {
+    "relative_residual": 2.1426277486165766e-58,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "169": {
+    "relative_residual": 4.805345373239177e-58,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "170": {
+    "relative_residual": 4.3639818880785024e-58,
+    "unit_defect": 1.2677950710357397e-70
+  },
+  "171": {
+    "relative_residual": 4.920414910426666e-58,
+    "unit_defect": 3.078930886801082e-70
+  },
+  "172": {
+    "relative_residual": 8.73177381165866e-58,
+    "unit_defect": 1.9922493973418767e-70
+  },
+  "173": {
+    "relative_residual": 1.2625656645227307e-57,
+    "unit_defect": 1.0866814894592055e-70
+  },
+  "174": {
+    "relative_residual": 3.516990498234968e-58,
+    "unit_defect": 1.8111358157653425e-70
+  },
+  "175": {
+    "relative_residual": 5.3592701339001125e-58,
+    "unit_defect": 1.0866814894592055e-70
+  },
+  "176": {
+    "relative_residual": 3.379120953356185e-58,
+    "unit_defect": 5.4334074472960274e-71
+  },
+  "177": {
+    "relative_residual": 5.066518997910026e-58,
+    "unit_defect": 1.2677950710357397e-70
+  },
+  "178": {
+    "relative_residual": 1.1339586962713399e-57,
+    "unit_defect": 2.3544765604949452e-70
+  },
+  "179": {
+    "relative_residual": 1.3581977687204973e-57,
+    "unit_defect": 1.2677950710357397e-70
+  },
+  "180": {
+    "relative_residual": 6.36649981222301e-58,
+    "unit_defect": 2.7167037236480137e-70
+  },
+  "181": {
+    "relative_residual": 3.776107534338855e-58,
+    "unit_defect": 1.2677950710357397e-70
+  },
+  "182": {
+    "relative_residual": 4.075246514781741e-58,
+    "unit_defect": 2.5355901420714795e-70
+  },
+  "183": {
+    "relative_residual": 6.218718538601059e-58,
+    "unit_defect": 5.4334074472960274e-71
+  },
+  "184": {
+    "relative_residual": 4.412806772722604e-58,
+    "unit_defect": 1.2677950710357397e-70
+  },
+  "185": {
+    "relative_residual": 4.410835836563269e-58,
+    "unit_defect": 9.961246986709384e-71
+  },
+  "186": {
+    "relative_residual": 1.1041903124860362e-57,
+    "unit_defect": 2.897817305224548e-70
+  },
+  "187": {
+    "relative_residual": 1.993357323580557e-58,
+    "unit_defect": 2.5355901420714795e-70
+  },
+  "188": {
+    "relative_residual": 1.242368176684776e-57,
+    "unit_defect": 2.3544765604949452e-70
+  },
+  "189": {
+    "relative_residual": 1.2384536396470796e-57,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "190": {
+    "relative_residual": 9.85138023119943e-58,
+    "unit_defect": 1.2677950710357397e-70
+  },
+  "191": {
+    "relative_residual": 4.334576480782525e-58,
+    "unit_defect": 1.0866814894592055e-70
+  },
+  "192": {
+    "relative_residual": 4.93964835469523e-58,
+    "unit_defect": 1.8111358157653425e-71
+  },
+  "193": {
+    "relative_residual": 1.1417349981392076e-57,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "194": {
+    "relative_residual": 3.025348380487903e-58,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "195": {
+    "relative_residual": 1.0360387034553504e-57,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "196": {
+    "relative_residual": 1.0738677831361006e-57,
+    "unit_defect": 9.055679078826712e-71
+  },
+  "197": {
+    "relative_residual": 6.866290868703271e-58,
+    "unit_defect": 5.4334074472960274e-71
+  },
+  "198": {
+    "relative_residual": 1.6968683685201179e-57,
+    "unit_defect": 1.448908652612274e-70
+  },
+  "199": {
+    "relative_residual": 5.134092508055514e-58,
+    "unit_defect": 1.0866814894592055e-70
+  },
+  "200": {
+    "relative_residual": 1.2107578020267228e-57,
+    "unit_defect": 2.173362978918411e-70
+  }
+}

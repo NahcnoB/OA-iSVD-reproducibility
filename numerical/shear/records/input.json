@@ -1,0 +1,21 @@
+{
+  "url": "https://huggingface.co/datasets/polymathic-ai/shear_flow/resolve/1bca59aef4f2167f1d07d875ace6ea8c646d7cce/data/test/shear_flow_Reynolds_1e4_Schmidt_1e0.hdf5",
+  "hdf5_sha256": "9a9be873a7802ed60c7733020967b4a02529b99ef06f98dfcfb3747478e2eac0",
+  "trajectory_index": 0,
+  "n": 200,
+  "nx": 256,
+  "ny": 512,
+  "block": 8,
+  "shape": [
+    32,
+    64
+  ],
+  "float_input": 32,
+  "t0": 0.0,
+  "t1": 19.9,
+  "max_step_error": 2.1371793224034263e-15,
+  "X": "f209fd14f8f39e2e07038be30d522038fa345adc399733b4ef4782785e226c5f",
+  "P": "177c96a15d55bb7281215135d6d3bf67412d8fce7b11159ba98b3af7c8e247d2",
+  "mean_p_space": 2.168404344971009e-19,
+  "mean_p_time": 8.624828282122188e-19
+}
